@@ -6,9 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Tool Media Downloader – Free Online PDF, Image & Text Tools</title>
-  <meta name="description" content="Explore free online tools for PDF conversion, image compression, QR code generation, password creation and everyday digital tasks. Simple, fast and easy to use.">
-  <meta name="keywords" content="free online tools, PDF tools, image tools, QR code generator, PDF compressor, image resizer">
+  <meta name="description" content="Explore free online tools for PDF conversion, image compression, QR code generation, password creation and everyday digital tasks. Simple, useful and easy to use.">
+  <meta name="keywords" content="free online tools, PDF tools, image tools, QR code generator, PDF compressor, image resizer, word counter">
   <meta name="author" content="Tool Media Downloader">
+  <meta name="robots" content="index, follow">
+
   <link rel="canonical" href="https://toolmediadownload.online/">
 
   <meta property="og:title" content="Tool Media Downloader – Free Online Tools">
@@ -17,6 +19,9 @@
   <meta property="og:url" content="https://toolmediadownload.online/">
 
   <meta name="theme-color" content="#D92745">
+
+  <!-- LIGHTNING FAVICON -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23D92745'/%3E%3Cpath d='M56 12L27 55h23l-5 34 30-47H52z' fill='white'/%3E%3C/svg%3E">
 
   <style>
     :root {
@@ -100,14 +105,14 @@
       border-radius: 50%;
       display: grid;
       place-items: center;
-      font-size: 26px;
-      font-weight: bold;
+      flex-shrink: 0;
     }
 
     .logo-name {
       font-size: 21px;
       font-weight: 800;
       line-height: 1.05;
+      color: var(--black);
     }
 
     .logo-name span {
@@ -134,35 +139,6 @@
     .nav-links a.active {
       background: var(--red);
       color: white;
-    }
-
-    .nav-search {
-      display: flex;
-      align-items: center;
-      border: 1px solid #dedede;
-      border-radius: 30px;
-      overflow: hidden;
-      width: 210px;
-      box-shadow: 0 3px 10px rgba(0,0,0,.04);
-    }
-
-    .nav-search input {
-      width: 100%;
-      min-width: 0;
-      border: 0;
-      outline: none;
-      padding: 11px 14px;
-      font-size: 13px;
-    }
-
-    .nav-search button {
-      border: 0;
-      background: var(--red);
-      color: white;
-      width: 43px;
-      height: 43px;
-      flex-shrink: 0;
-      font-size: 18px;
     }
 
     .mobile-menu {
@@ -217,8 +193,8 @@
       border: 1px solid #e1e1e1;
       border-radius: 14px;
       overflow: hidden;
-      box-shadow: var(--shadow);
       max-width: 610px;
+      box-shadow: var(--shadow);
     }
 
     .hero-search .search-icon {
@@ -321,8 +297,11 @@
       border-radius: 50%;
       display: grid;
       place-items: center;
-      font-size: 55px;
-      font-weight: bold;
+    }
+
+    .screen-logo svg {
+      width: 55px;
+      height: 55px;
     }
 
     .laptop-base {
@@ -344,7 +323,7 @@
       border-radius: 13px;
       background: white;
       color: var(--red);
-      font-size: 30px;
+      font-size: 27px;
       font-weight: 800;
       box-shadow: var(--shadow);
     }
@@ -354,7 +333,7 @@
     .float-three { bottom: 30px; right: 2%; transform: rotate(8deg); }
     .float-four { bottom: 25px; left: 4%; transform: rotate(-8deg); }
 
-    /* SECTION COMMON */
+    /* COMMON SECTIONS */
 
     .section {
       padding: 38px 0;
@@ -407,7 +386,6 @@
       border: 1px solid #F8E7EB;
       border-radius: 17px;
       padding: 18px;
-      margin-top: 0;
     }
 
     .popular-section .section-heading {
@@ -816,6 +794,28 @@
       font-size: 20px;
     }
 
+    /* ABOUT STRIP */
+
+    .about-strip {
+      background: #FFF7F9;
+    }
+
+    .about-strip-inner {
+      max-width: 950px;
+      text-align: center;
+    }
+
+    .about-strip h2 {
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .about-strip p {
+      color: #555;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
     /* FOOTER */
 
     .footer {
@@ -824,15 +824,15 @@
       padding: 45px 0 18px;
     }
 
+    .footer .logo-name {
+      color: white;
+    }
+
     .footer-grid {
       display: grid;
       grid-template-columns: 1.5fr 1fr 1fr 1fr;
       gap: 35px;
       padding-bottom: 30px;
-    }
-
-    .footer .logo-name {
-      color: white;
     }
 
     .footer-description {
@@ -931,7 +931,6 @@
       .logo-icon {
         width: 40px;
         height: 40px;
-        font-size: 22px;
       }
 
       .logo-name {
@@ -940,11 +939,6 @@
 
       .mobile-menu {
         display: block;
-      }
-
-      .nav-search {
-        order: 2;
-        width: 100%;
       }
 
       .nav-links {
@@ -993,7 +987,11 @@
       .screen-logo {
         width: 75px;
         height: 75px;
-        font-size: 40px;
+      }
+
+      .screen-logo svg {
+        width: 42px;
+        height: 42px;
       }
 
       .floating-icon {
@@ -1126,8 +1124,13 @@
   <header class="header">
     <div class="container navbar">
 
-      <a href="index.html" class="logo">
-        <div class="logo-icon">🔧</div>
+      <a href="index.html" class="logo" aria-label="Tool Media Downloader Home">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="white" aria-hidden="true">
+            <path d="M13 2L4 14h7l-1 8 10-13h-7l1-7z"/>
+          </svg>
+        </div>
+
         <div class="logo-name">
           Tool Media
           <span>Downloader</span>
@@ -1146,11 +1149,6 @@
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </nav>
-
-      <form class="nav-search" id="topSearch">
-        <input type="search" id="topSearchInput" placeholder="Search tools..." aria-label="Search tools">
-        <button type="submit" aria-label="Search">⌕</button>
-      </form>
 
     </div>
   </header>
@@ -1173,14 +1171,17 @@
             Simple. Fast. Secure. – All in One Place
           </p>
 
+          <!-- ONLY ONE SEARCH BAR -->
           <form class="hero-search" id="heroSearch">
             <span class="search-icon">⌕</span>
+
             <input
               type="search"
               id="heroSearchInput"
               placeholder="Search for a tool (e.g. PDF Compressor)..."
-              aria-label="Find an online tool"
+              aria-label="Search for an online tool"
             >
+
             <button type="submit">Search</button>
           </form>
 
@@ -1193,7 +1194,7 @@
           <div class="search-message" id="searchMessage" role="status"></div>
         </div>
 
-        <!-- CSS ILLUSTRATION -->
+        <!-- HERO ILLUSTRATION -->
         <div class="hero-art" aria-label="Illustration of online digital tools">
           <div class="art-circle"></div>
 
@@ -1204,7 +1205,11 @@
 
           <div class="laptop">
             <div class="laptop-screen">
-              <div class="screen-logo">🔧</div>
+              <div class="screen-logo">
+                <svg viewBox="0 0 24 24" fill="white" aria-hidden="true">
+                  <path d="M13 2L4 14h7l-1 8 10-13h-7l1-7z"/>
+                </svg>
+              </div>
             </div>
             <div class="laptop-base"></div>
           </div>
@@ -1275,7 +1280,9 @@
             <span class="accent"></span>
             <div>
               Our Tools Collection
-              <p class="section-description">10 powerful tools to help you work smarter, not harder.</p>
+              <p class="section-description">
+                10 powerful tools to help you work smarter, not harder.
+              </p>
             </div>
           </div>
 
@@ -1367,7 +1374,9 @@
               <span class="accent"></span>
               Explore All Our Tools
             </h2>
-            <p class="section-description">Find the right tool for your everyday digital tasks.</p>
+            <p class="section-description">
+              Find the right tool for your everyday digital tasks.
+            </p>
           </div>
         </div>
 
@@ -1458,7 +1467,9 @@
               <span class="accent"></span>
               How Our Tools Work
             </h2>
-            <p class="section-description">A simple process designed to make everyday tasks easier.</p>
+            <p class="section-description">
+              A simple process designed to make everyday tasks easier.
+            </p>
           </div>
         </div>
 
@@ -1494,7 +1505,9 @@
         <div class="section-heading">
           <div>
             <h2 class="section-title">📖 Latest Blog Posts</h2>
-            <p class="section-description">Helpful guides and tips to get the most out of digital tools.</p>
+            <p class="section-description">
+              Helpful guides and tips to get the most out of digital tools.
+            </p>
           </div>
           <a href="blog/index.html" class="view-link">View All Articles →</a>
         </div>
@@ -1556,7 +1569,9 @@
               <span class="accent"></span>
               Frequently Asked Questions
             </h2>
-            <p class="section-description">Answers to common questions about our online tools.</p>
+            <p class="section-description">
+              Answers to common questions about our online tools.
+            </p>
           </div>
         </div>
 
@@ -1618,15 +1633,19 @@
 
 
     <!-- ABOUT SECTION -->
-    <section class="section" style="background:#FFF7F9;">
-      <div class="container" style="max-width:950px;text-align:center;">
-        <h2 style="font-size:27px;margin-bottom:12px;">
-          Making Everyday Digital Tasks Simpler
-        </h2>
-        <p style="color:#555;font-size:15px;line-height:1.9;">
+    <section class="section about-strip">
+      <div class="container about-strip-inner">
+
+        <h2>Making Everyday Digital Tasks Simpler</h2>
+
+        <p>
           Tool Media Downloader is an online platform bringing together useful tools for documents, images, text and everyday digital tasks. Our goal is to make common online tasks easier to understand and complete through straightforward interfaces and practical guides. Whether you need to work with a PDF, adjust an image, count words or generate a QR code, explore our tool collection and find a solution that fits your needs.
         </p>
-        <a href="about.html" class="primary-btn" style="margin-top:18px;">More About Us →</a>
+
+        <a href="about.html" class="primary-btn" style="margin-top:18px;">
+          More About Us →
+        </a>
+
       </div>
     </section>
 
@@ -1640,12 +1659,19 @@
       <div class="footer-grid">
 
         <div>
-          <a href="index.html" class="logo">
-            <div class="logo-icon">🔧</div>
+          <a href="index.html" class="logo" aria-label="Tool Media Downloader Home">
+
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="white" aria-hidden="true">
+                <path d="M13 2L4 14h7l-1 8 10-13h-7l1-7z"/>
+              </svg>
+            </div>
+
             <div class="logo-name">
               Tool Media
               <span>Downloader</span>
             </div>
+
           </a>
 
           <p class="footer-description">
@@ -1703,9 +1729,20 @@
 
     mobileMenu.addEventListener("click", function () {
       navLinks.classList.toggle("show");
+
       mobileMenu.textContent =
         navLinks.classList.contains("show") ? "✕" : "☰";
     });
+
+
+    // CLOSE MOBILE MENU AFTER NAVIGATION
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        mobileMenu.textContent = "☰";
+      });
+    });
+
 
     // CATEGORY ACCORDIONS
     document.querySelectorAll(".category-toggle").forEach(function (button) {
@@ -1715,6 +1752,7 @@
       });
     });
 
+
     // FAQ ACCORDIONS
     document.querySelectorAll(".faq-question").forEach(function (button) {
       button.addEventListener("click", function () {
@@ -1722,9 +1760,12 @@
         item.classList.toggle("open");
 
         const symbol = button.querySelector("span");
-        symbol.textContent = item.classList.contains("open") ? "−" : "+";
+
+        symbol.textContent =
+          item.classList.contains("open") ? "−" : "+";
       });
     });
+
 
     // TOOL SEARCH
     const searchableTools = Array.from(
@@ -1743,42 +1784,53 @@
       }
 
       const matches = searchableTools.filter(function (tool) {
-        const terms = (tool.getAttribute("data-search") || "").toLowerCase();
+        const terms =
+          (tool.getAttribute("data-search") || "").toLowerCase();
+
         const title = tool.innerText.toLowerCase();
+
         return terms.includes(value) || title.includes(value);
       });
 
       if (matches.length > 0) {
         const firstMatch = matches[0];
-        firstMatch.scrollIntoView({ behavior: "smooth", block: "center" });
+
+        firstMatch.scrollIntoView({
+          behavior: "smooth",
+          block: "center"
+        });
 
         firstMatch.style.outline = "2px solid #D92745";
+
         setTimeout(function () {
           firstMatch.style.outline = "";
         }, 2500);
 
         searchMessage.style.display = "none";
+
       } else {
         searchMessage.style.display = "block";
+
         searchMessage.textContent =
-          "No matching tool found. Try searching for PDF, image, QR code, password or word counter.";
+          "No matching tool found. Try PDF, image, QR code, password or word counter.";
       }
     }
 
+
+    // HERO SEARCH FORM
     document.getElementById("heroSearch").addEventListener("submit", function (event) {
       event.preventDefault();
-      searchTools(document.getElementById("heroSearchInput").value);
+
+      searchTools(
+        document.getElementById("heroSearchInput").value
+      );
     });
 
-    document.getElementById("topSearch").addEventListener("submit", function (event) {
-      event.preventDefault();
-      const value = document.getElementById("topSearchInput").value;
-      document.getElementById("heroSearchInput").value = value;
-      searchTools(value);
-    });
 
     // CURRENT YEAR
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
   </script>
 
 </body>
